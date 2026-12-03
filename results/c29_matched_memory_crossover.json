@@ -1,0 +1,138 @@
+{
+ "source": "lane AE1.1 certificate sha256 8a0edd0a..., pillar2a",
+ "note": "Starlight column is the v2 fused-adjoint kernel run through the v3 matched-memory harness",
+ "rows": [
+  {
+   "n": 12,
+   "c_dtype": "c64",
+   "starlight_ms": 0.7821,
+   "lightning_gpu_ms": 10.3554,
+   "lightning_qubit_ms": 5.4947,
+   "starlight_board_delta_mib": 308,
+   "lightning_gpu_board_delta_mib": 300,
+   "starlight_torch_alloc_peak_mib": 0.07,
+   "grad_max_diff_vs_lightning_gpu": 2.658671491850839e-07
+  },
+  {
+   "n": 14,
+   "c_dtype": "c64",
+   "starlight_ms": 0.9607,
+   "lightning_gpu_ms": 11.4066,
+   "lightning_qubit_ms": 8.8236,
+   "starlight_board_delta_mib": 308,
+   "lightning_gpu_board_delta_mib": 300,
+   "starlight_torch_alloc_peak_mib": 0.26,
+   "grad_max_diff_vs_lightning_gpu": 1.165076165765555e-06
+  },
+  {
+   "n": 16,
+   "c_dtype": "c64",
+   "starlight_ms": 1.0862,
+   "lightning_gpu_ms": 13.1319,
+   "lightning_qubit_ms": 20.6722,
+   "starlight_board_delta_mib": 308,
+   "lightning_gpu_board_delta_mib": 300,
+   "starlight_torch_alloc_peak_mib": 1.01,
+   "grad_max_diff_vs_lightning_gpu": 9.154050728543695e-07
+  },
+  {
+   "n": 18,
+   "c_dtype": "c64",
+   "starlight_ms": 3.2698,
+   "lightning_gpu_ms": 16.3756,
+   "lightning_qubit_ms": 77.9204,
+   "starlight_board_delta_mib": 312,
+   "lightning_gpu_board_delta_mib": 302,
+   "starlight_torch_alloc_peak_mib": 4.01,
+   "grad_max_diff_vs_lightning_gpu": 3.1069620790025176e-07
+  },
+  {
+   "n": 20,
+   "c_dtype": "c64",
+   "starlight_ms": 11.9191,
+   "lightning_gpu_ms": 38.9107,
+   "lightning_qubit_ms": 564.8862,
+   "starlight_board_delta_mib": 328,
+   "lightning_gpu_board_delta_mib": 374,
+   "starlight_torch_alloc_peak_mib": 16.01,
+   "grad_max_diff_vs_lightning_gpu": 7.616036090674072e-07
+  },
+  {
+   "n": 22,
+   "c_dtype": "c64",
+   "starlight_ms": 46.6692,
+   "lightning_gpu_ms": 117.9967,
+   "lightning_qubit_ms": null,
+   "starlight_board_delta_mib": 372,
+   "lightning_gpu_board_delta_mib": 494,
+   "starlight_torch_alloc_peak_mib": 64.01,
+   "grad_max_diff_vs_lightning_gpu": 4.170143791393244e-07
+  },
+  {
+   "n": 12,
+   "c_dtype": "c128",
+   "starlight_ms": 0.7477,
+   "lightning_gpu_ms": 9.677,
+   "lightning_qubit_ms": 5.3538,
+   "starlight_board_delta_mib": 308,
+   "lightning_gpu_board_delta_mib": 300,
+   "starlight_torch_alloc_peak_mib": 0.13,
+   "grad_max_diff_vs_lightning_gpu": 3.1086244689504383e-15
+  },
+  {
+   "n": 14,
+   "c_dtype": "c128",
+   "starlight_ms": 0.8607,
+   "lightning_gpu_ms": 11.1539,
+   "lightning_qubit_ms": 10.6513,
+   "starlight_board_delta_mib": 308,
+   "lightning_gpu_board_delta_mib": 334,
+   "starlight_torch_alloc_peak_mib": 0.51,
+   "grad_max_diff_vs_lightning_gpu": 3.552713678800501e-15
+  },
+  {
+   "n": 16,
+   "c_dtype": "c128",
+   "starlight_ms": 1.017,
+   "lightning_gpu_ms": 14.3618,
+   "lightning_qubit_ms": 28.9301,
+   "starlight_board_delta_mib": 310,
+   "lightning_gpu_board_delta_mib": 300,
+   "starlight_torch_alloc_peak_mib": 2.01,
+   "grad_max_diff_vs_lightning_gpu": 3.3306690738754696e-15
+  },
+  {
+   "n": 18,
+   "c_dtype": "c128",
+   "starlight_ms": 2.6272,
+   "lightning_gpu_ms": 23.4176,
+   "lightning_qubit_ms": 128.2595,
+   "starlight_board_delta_mib": 328,
+   "lightning_gpu_board_delta_mib": 354,
+   "starlight_torch_alloc_peak_mib": 8.01,
+   "grad_max_diff_vs_lightning_gpu": 1.5987211554602254e-14
+  },
+  {
+   "n": 20,
+   "c_dtype": "c128",
+   "starlight_ms": 9.8127,
+   "lightning_gpu_ms": 63.0169,
+   "lightning_qubit_ms": 972.814,
+   "starlight_board_delta_mib": 348,
+   "lightning_gpu_board_delta_mib": 316,
+   "starlight_torch_alloc_peak_mib": 32.01,
+   "grad_max_diff_vs_lightning_gpu": 1.6986412276764895e-14
+  },
+  {
+   "n": 22,
+   "c_dtype": "c128",
+   "starlight_ms": 39.0556,
+   "lightning_gpu_ms": 222.464,
+   "lightning_qubit_ms": null,
+   "starlight_board_delta_mib": 436,
+   "lightning_gpu_board_delta_mib": 364,
+   "starlight_torch_alloc_peak_mib": 128.01,
+   "grad_max_diff_vs_lightning_gpu": 1.0297318553398327e-13
+  }
+ ]
+}

@@ -3,3 +3,7 @@
 32754d3aaefecd34b6c8e1a9941ea392c3041dcef062f5082914c07ecac1274a  ./replay/lean_axioms.txt  (original, before path redaction)
 8eb5e08ebfe9797abcbf51559d0085f68a26db53b1e9f8be0d80d0617574c098  ./replay/neg_mut_fused_badnorm.out  (original, before path redaction)
 a2ab4591c0fec315e81522328b02cec4d9a485b3a9e41945480ebd7a005fab9e  ./replay/neg_mut_fused_nohermitian.out  (original, before path redaction)
+b97da662423fc67f2c877962d8102bd071ffd9aa5bff0800b847bf4d4292b72b  ./bench/matched_memory/bench_sl3_matched_mem.py  (original, before path redaction; C29 addition)
+09af23d9a2b55bb245a8cd70f9e220d3374b1d5cc93005b48d2a233dd69a8cae  ./replay/c29/lean_angle_axioms.txt  (original, before path redaction; C29 addition)
+redacted ./replay/c29/neg_mutA_two_pi.out (log output, original in audit workdir)
+redacted ./replay/c29/neg_mutA_sorry.out (log output, original in audit workdir)

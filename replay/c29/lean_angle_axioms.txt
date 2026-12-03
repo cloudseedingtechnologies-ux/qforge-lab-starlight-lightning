@@ -1,0 +1,8 @@
+LEAN_OK_NANODA_OK ANTIGRAVITY_AE2_2_ExactAngleReduction.lean log=/path/to/lab/external/agent-access/work/lean/lean436_ANTIGRAVITY_AE2_2_ExactAngleReduction.log
+'AntigravityAE22Angle.pauliRotOp_period_four_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntigravityAE22Angle.pauliRotOp_add_two_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntigravityAE22Angle.ctrl_pauliRotOp_not_two_pi_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntigravityAE22Angle.ctrl_phaseShiftOp_period_two_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntigravityAE22Angle.ctrl_globalPhaseOp_period_two_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntigravityAE22Angle.rational_four_pi_reduction_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+rc=0
