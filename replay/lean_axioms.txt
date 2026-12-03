@@ -1,0 +1,5 @@
+LEAN_OK_NANODA_OK ANTIGRAVITY_AD2_2_FusedAdjointCommutingLayer.lean log=/path/to/lab/external/agent-access/work/lean/lean436_ANTIGRAVITY_AD2_2_FusedAdjointCommutingLayer.log
+'AntigravityAD22Adjoint.pauliRotOp_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntigravityAD22Adjoint.adjoint_gradient_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntigravityAD22Adjoint.commuting_diag_layer_simultaneous_gradient' depends on axioms: [propext,
+rc=0

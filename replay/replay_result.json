@@ -1,0 +1,82 @@
+{
+ "n8_c128": {
+  "sl": {
+   "median_ms": 1.6337939887307584,
+   "expval": 1.6918928151843522,
+   "torch_peak_mib": 0.01513671875,
+   "nvsmi_delta_mib": 44
+  },
+  "default.qubit": {
+   "diff": "parameter-shift",
+   "median_ms": 521.5506190434098,
+   "expval_abs_diff": 3.1086244689504383e-15,
+   "grad_max_abs_diff": 1.3322676295501878e-15,
+   "speedup_ref_over_sl": 319.226672787911,
+   "ref_nvsmi_delta_mib": 0
+  }
+ },
+ "n10_c128": {
+  "sl": {
+   "median_ms": 1.9087980035692453,
+   "expval": -0.03215857083662879,
+   "torch_peak_mib": 0.03857421875,
+   "nvsmi_delta_mib": 0
+  },
+  "default.qubit": {
+   "diff": "parameter-shift",
+   "median_ms": 873.6592499772087,
+   "expval_abs_diff": 8.326672684688674e-17,
+   "grad_max_abs_diff": 9.43689570931383e-16,
+   "speedup_ref_over_sl": 457.70125929698196,
+   "ref_nvsmi_delta_mib": 0
+  }
+ },
+ "n18_c128": {
+  "sl": {
+   "median_ms": 3.3866330049932003,
+   "expval": 1.414524520017185,
+   "torch_peak_mib": 8.00927734375,
+   "nvsmi_delta_mib": 20
+  },
+  "lightning.gpu": {
+   "diff": "adjoint",
+   "median_ms": 60.02248096046969,
+   "expval_abs_diff": 3.1086244689504383e-15,
+   "grad_max_abs_diff": 1.0325074129013956e-14,
+   "speedup_ref_over_sl": 17.723349672661154,
+   "ref_nvsmi_delta_mib": 301
+  },
+  "lightning.qubit": {
+   "diff": "adjoint",
+   "median_ms": 545.5642890301533,
+   "expval_abs_diff": 6.8833827526759706e-15,
+   "grad_max_abs_diff": 1.432187701766452e-14,
+   "speedup_ref_over_sl": 161.09341881029968,
+   "ref_nvsmi_delta_mib": 0
+  }
+ },
+ "n20_c64": {
+  "sl": {
+   "median_ms": 12.329671997576952,
+   "expval": -0.6914644493832858,
+   "torch_peak_mib": 16.00927734375,
+   "nvsmi_delta_mib": 20
+  },
+  "lightning.gpu": {
+   "diff": "adjoint",
+   "median_ms": 90.83305596141145,
+   "expval_abs_diff": 5.707964627621465e-07,
+   "grad_max_abs_diff": 1.6423723332437135e-06,
+   "speedup_ref_over_sl": 7.367029388880914,
+   "ref_nvsmi_delta_mib": 325
+  },
+  "lightning.qubit": {
+   "diff": "adjoint",
+   "median_ms": 1905.0293819746003,
+   "expval_abs_diff": 5.032040146124572e-06,
+   "grad_max_abs_diff": 1.142625047800827e-05,
+   "speedup_ref_over_sl": 154.50770972244678,
+   "ref_nvsmi_delta_mib": 0
+  }
+ }
+}
